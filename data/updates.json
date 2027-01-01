@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T10:54:45.410Z",
+  "generatedAt": "2027-01-01T11:03:43.094Z",
   "org": "daomar-dev",
   "repos": [
     {
@@ -9,7 +9,7 @@
       "description": "daomar.dev landing site The static landing page for daomar.dev — an independent AI venture studio.",
       "language": "HTML",
       "stars": 0,
-      "updatedAt": "2026-12-30T10:44:39Z",
+      "updatedAt": "2026-12-31T10:54:46Z",
       "topics": []
     },
     {
@@ -44,11 +44,18 @@
   ],
   "items": [
     {
-      "date": "2026-12-31T10:54:44.965Z",
+      "date": "2027-01-01T11:03:42.584Z",
       "source": "luckydraw.daomar.dev",
       "title": "Lucky Draw — 15 public URLs discovered",
       "summary": "Lucky Draw Bot A free Microsoft Teams app that runs fair, transparent prize draws inside any channel.",
       "url": "https://luckydraw.daomar.dev/"
+    },
+    {
+      "date": "2026-12-31T10:54:45Z",
+      "source": "daomar-dev.github.io · commit",
+      "title": "chore(data): daily refresh 2026-12-31",
+      "summary": "By daomar-bot",
+      "url": "https://github.com/daomar-dev/daomar-dev.github.io/commit/08d3b230609d263d8d39428b6070b48ab02f80ab"
     },
     {
       "date": "2026-12-30T10:44:38Z",
@@ -63,13 +70,6 @@
       "title": "chore(data): daily refresh 2026-12-29",
       "summary": "By daomar-bot",
       "url": "https://github.com/daomar-dev/daomar-dev.github.io/commit/0c689ce116dbdd0e48d7f7e225254abb42796144"
-    },
-    {
-      "date": "2026-12-28T11:29:15Z",
-      "source": "daomar-dev.github.io · commit",
-      "title": "chore(data): daily refresh 2026-12-28",
-      "summary": "By daomar-bot",
-      "url": "https://github.com/daomar-dev/daomar-dev.github.io/commit/6c30fed7024a61ede1569e49949456f7603f8d9f"
     },
     {
       "date": "2026-05-03T10:55:33Z",
